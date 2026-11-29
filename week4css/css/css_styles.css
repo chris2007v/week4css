@@ -1,0 +1,87 @@
+/* =====================================================
+   Week 4 Homework - External Stylesheet
+   Author: Christian Vazquez
+   ===================================================== */
+
+/* 1. Element Selector (Font & Color styles) */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #111114;
+    color: #e4e4e7;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* 2. ID Selector (Positioning & Text Formatting styles) */
+#top-banner {
+    position: relative;
+    top: 0;
+    background-color: #1c1c22;
+    border-bottom: 3px solid #6366f1;
+    padding: 32px 20px;
+    text-align: center;
+}
+
+#top-banner h1 {
+    margin: 0;
+    font-size: 2.4rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+/* 3. Class Selector (Box Model: margin, border, padding) */
+.card {
+    background-color: #1c1c22;
+    border: 1px solid #2e2e38;
+    border-left: 4px solid #6366f1;
+    border-radius: 6px;
+    padding: 24px;
+    margin: 24px auto;
+    max-width: 680px;
+    width: 88%;
+}
+
+.tagline {
+    color: #a1a1aa;
+    font-style: italic;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+/* 4. Descendant Selector (Text formatting & spacing) */
+.card h2 {
+    margin-top: 0;
+    color: #818cf8;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    letter-spacing: 1px;
+}
+
+.inspo-list {
+    padding-left: 20px;
+}
+
+.inspo-list li {
+    margin-bottom: 10px;
+}
+
+/* 5. Pseudo-Class Selector (Interactive link color) */
+a {
+    color: #818cf8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #c7d2fe;
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #71717a;
+    font-size: 0.9rem;
+}
