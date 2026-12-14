@@ -1,0 +1,82 @@
+/* =====================================================
+   Week 4 Homework - External Stylesheet
+   Author: Christian Vazquez
+   ===================================================== */
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #110e10;
+    color: #f3eff1;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+#top-banner {
+    position: relative;
+    top: 0;
+    background-color: #1b1619;
+    border-bottom: 3px solid #ff006c;
+    padding: 32px 20px;
+    text-align: center;
+}
+
+#top-banner h1 {
+    margin: 0;
+    font-size: 2.4rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+.card {
+    background-color: #1b1619;
+    border: 1px solid #32282e;
+    border-left: 4px solid #ff006c;
+    border-radius: 6px;
+    padding: 24px;
+    margin: 24px auto;
+    max-width: 680px;
+    width: 88%;
+}
+
+.tagline {
+    color: #bdb2b8;
+    font-style: italic;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #ff006c;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    letter-spacing: 1px;
+}
+
+.inspo-list {
+    padding-left: 20px;
+}
+
+.inspo-list li {
+    margin-bottom: 10px;
+}
+
+a {
+    color: #ff006c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff80b5;
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #bdb2b8;
+    font-size: 0.95rem;
+}
